@@ -1,14 +1,16 @@
 # example4
 
+Hi Pablo and Pooya, I've cross-checked the old excel and updated the Video Availability Notes in ARGES Commons for all 12 studies mentioned by Pooya.
 
-Hi Basudeb, I checked Lynn's email, but I couldn't find the attachment containing her responses to the Gap Analysis spreadsheet.
 
-I noticed she also mentioned sharing the eCRF through MS Teams. I'll check whether I can access that file.
 
-Could you please confirm if you received the updated Gap Analysis spreadsheet as an attachment?
+Here's a summary of the findings:
+- Available in DSA only: DUET-CD, PRISM (SCARLET) and UNIStar.
+- Available in EDV only: FIGARO UC 301 and 302.
+- Videos reported as lost: UNITI-1, UNITI-2 and IM-UNITI, as documented in the previous inventory based on Aleksandar's communication.
+- Missing from both EDV and DSA (videos never transferred to J&J): PROgECT, PURSUIT-J and CARMEN CD 305/306.
 
-<img width="1830" height="1113" alt="image" src="https://github.com/user-attachments/assets/247e50b2-d81b-4602-94b8-6fc7efd145ec" />
 
-<img width="1761" height="1062" alt="image" src="https://github.com/user-attachments/assets/2b3b769c-0949-48a8-a23c-e11ce7d27872" />
 
+All of these details are reflected in our new ARGES commons database > 02_DATA_AVAILABILITY tab > Column "Video Availability Notes"
 
